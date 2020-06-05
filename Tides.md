@@ -3,3 +3,7 @@ Uses the `tidal_opt` driver and the short period `sp` tidal constituents instead
 Japan DART, described in [Mathematical GeoEnergy](https://agupubs.onlinelibrary.wiley.com/doi/10.1002/9781119434351.ch12).
 ![](https://imagizer.imageshack.com/img922/8716/LClDrl.png)
 
+
+# Comparison between LTE analysis and conventional tidal analysis
+
+![](https://imagizer.imageshack.com/img924/3064/rotavV.png)
