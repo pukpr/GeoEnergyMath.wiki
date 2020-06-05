@@ -5,13 +5,13 @@ The LTE project is derived from [Chapter 11](https://agupubs.onlinelibrary.wiley
 # Oceanic Indices
 
 * [ENSO-related](ENSO) -- NINO34, SOI, etc
-* AMO 
-* PDO -- aka IPO
-* IOD -- aka DMI
-* NAO
+* [AMO](ENSO) 
+* [PDO](ENSO) -- aka IPO
+* [IOD](ENSO) -- aka DMI
+* [NAO](NAO)
 * PNA
-* AAO -- aka SAM
-* AO  -- aka NAM
+* [AAO](NAO) -- aka SAM
+* [AO](NAO)  -- aka NAM
 
 # Atmospheric Indices
 
