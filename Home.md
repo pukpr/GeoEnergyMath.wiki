@@ -9,7 +9,7 @@ The LTE project is derived from [Chapter 11](https://agupubs.onlinelibrary.wiley
 * [PDO](ENSO) -- aka IPO
 * [IOD](ENSO) -- aka DMI
 * [NAO](NAO)
-* PNA
+* [PNA](PNA)
 * [AAO](NAO) -- aka SAM
 * [AO](NAO)  -- aka NAM
 
