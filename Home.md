@@ -15,14 +15,16 @@ The LTE project is derived from [Chapter 11](https://agupubs.onlinelibrary.wiley
 
 # Atmospheric Indices
 
-* QBO
+* [QBO](QBO)
 * [MJO](MJO)
-* SAO
+* [SAO](QBO)
 
 # Geophysical measures
 
-* [Chandler wobble](cw)
+* [Chandler wobble](CW)
 * [delta LOD](LOD) (deviations in length-of-day)
-* [conventional tidal analysis](tides)
+* [conventional tidal analysis](Tides)
+
+
 
 
