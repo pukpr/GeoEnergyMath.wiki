@@ -8,12 +8,17 @@ delta LOD
 
 ---
 
-Typical strength of tidal components resolved in a dLOD signal
+Typical strength of tidal components resolved in a dLOD signal ([from post](https://geoenergymath.com/2020/04/19/length-of-day-ii/))
 
 ![](https://imagizer.imageshack.com/img921/2219/9CaQT3.png)
 
+From the above research article, the strongest amplitudes are in order:
+
+ 13.66, 13.63, 27.55, 9.133, 14.7, 7.09, 6.859, 13.78 ... which matches well with the following from the GEM fit over the training interval.
+
 <pre>
 Constituent (days)   Amplitude        phase
+--------------------------------------------------
   13.66083077000,   0.41230075294,  -4.52253414453,
   13.63341568000,   0.10881491537,  -0.96115837934,
   27.55454988000,  -0.04208881765,  -0.83536966424,
@@ -38,7 +43,8 @@ Constituent (days)   Amplitude        phase
   27.21222082000,  -0.00000000000,   0.00000570169,
 </pre>
 
-
+other parameters:
+<pre>
    0.00000041078, offset
    0.00004431151, bg
   -0.14159078750, mP
@@ -47,3 +53,4 @@ Constituent (days)   Amplitude        phase
  107.91350557768, fB
    3.09687336948, k0
    0.06320203517, init
+</pre>
