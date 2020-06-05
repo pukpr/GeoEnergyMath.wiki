@@ -1,13 +1,11 @@
+* ENSO- nino34_soi.txt
+* AMO - amo.txt
+* PDO - pdo.txt 
+* IOD - iod.txt
+* SOI - soi.txt
 
----
-ENSO- nino34_soi.txt
-AMO - amo.txt
-PDO - pdo.txt 
-IOD - iod.txt
-SOI - soi.txt
----
-These all use `enso_opt` with the default settings, tuned for ENSO. 
-The no-ENSO datasets will take some time to find a solution.  
+These all use the `enso_opt` driver exec with the default settings, which are tuned for ENSO. 
+Thus, the no-ENSO datasets will take some time to find a solution.  
 All rely on an annual delta-like impulse `IMPULSE=DELTA`.
 
 ENSO training interval
