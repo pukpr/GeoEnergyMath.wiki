@@ -21,7 +21,7 @@ The LTE project is derived from [Chapter 11](https://agupubs.onlinelibrary.wiley
 
 # Geophysical measures
 
-* Chandler Wobble
+* [Chandler wobble](cw)
 * [delta LOD](LOD) (deviations in length-of-day)
 * conventional tidal analysis
 
