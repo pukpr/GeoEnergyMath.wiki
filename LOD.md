@@ -6,3 +6,8 @@ delta LOD
 ---
 ![](https://imagizer.imageshack.com/img924/748/uIBabl.png)
 
+---
+
+Typical strength of tidal components resolved in a dLOD signal
+
+![](https://imagizer.imageshack.com/img921/2219/9CaQT3.png)
