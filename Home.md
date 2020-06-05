@@ -25,6 +25,11 @@ The LTE project is derived from [Chapter 11](https://agupubs.onlinelibrary.wiley
 * [delta LOD](LOD) (deviations in length-of-day)
 * [conventional tidal analysis](Tides)
 
+Applying a training interval essentially means that the model is fit or trained against one interval and then tested or validated against an orthogonal interval.
+
+![](https://imagizer.imageshack.com/img922/5104/VPfVYE.png)
+
+
 
 
 
