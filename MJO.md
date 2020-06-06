@@ -16,6 +16,9 @@ This uses the `enso_opt` driver but needs tuning for a daily data set.
 `export SPREAD_MAX=0.1`
 `export MAXLOOPS=100000`
 
+
+![](https://imagizer.imageshack.com/img922/5086/7VUrwn.png)
+
 ---
 
 Explore split training
