@@ -54,3 +54,12 @@ other parameters:
    3.09687336948, k0
    0.06320203517, init
 </pre>
+
+The long period harmonics faster than monthly and fortnightly are generated through nonlinear reactions, possibly through a Newtonian gravitational model. As R is the distance of the moon to the earth, the inverse cube law of tidal gravitational forcing will create cross-terms as r(t) is slightly changed due to the interactions of the tidal constituents.
+
+_1/(R+r(t))^3_
+
+![f1](http://chart.apis.google.com/chart?cht=tx&chl=G\=\\frac{1}{(R-r(t))^3})
+
+![](https://imagizer.imageshack.com/img922/3247/UQMfpu.png)
+
