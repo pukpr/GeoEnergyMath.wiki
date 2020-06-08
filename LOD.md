@@ -8,9 +8,9 @@ delta LOD
 
 ---
 
-Typical strength of tidal components resolved in a dLOD signal ([from post](https://geoenergymath.com/2020/04/19/length-of-day-ii/))
+Typical strength of tidal components resolved in a dLOD signal ([from post](https://geoenergymath.com/2020/04/19/length-of-day-ii/)). The red insets are amplitudes for the [ENSO](ENSO) model.
 
-![](https://imagizer.imageshack.com/img921/2219/9CaQT3.png)
+![](https://imagizer.imageshack.com/img922/3986/ehrfki.png)
 
 From the above research article, the strongest amplitudes are in order:
 
