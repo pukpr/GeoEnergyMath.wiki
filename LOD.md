@@ -43,7 +43,7 @@ Constituent (days)   Amplitude        phase
   27.21222082000,  -0.00000000000,   0.00000570169,
 </pre>
 
-The tidal constituents used in fitting LOD versus ENSO
+The tidal constituents used in fitting dLOD/dt versus ENSO. The annual and semi-annual terms are likely not accurate for ENSO because of the annual impulse (which obscures the strength). The 9.13 term is aliased very close to 40 years so also disappears with an annual impulse. The 27.66 term is stronger in the research article than the LOD fit finds. 
 
 ![](https://imagizer.imageshack.com/img924/6130/DbQTBn.png)
 
