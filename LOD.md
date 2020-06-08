@@ -43,7 +43,11 @@ Constituent (days)   Amplitude        phase
   27.21222082000,  -0.00000000000,   0.00000570169,
 </pre>
 
-other parameters:
+The tidal constituents used in fitting LOD versus ENSO
+
+![](https://imagizer.imageshack.com/img924/6130/DbQTBn.png)
+
+other fitting parameters:
 <pre>
    0.00000041078, offset
    0.00004431151, bg
@@ -55,11 +59,15 @@ other parameters:
    0.06320203517, init
 </pre>
 
+
+
+# Discussion on tidal harmonics
+
 The long period harmonics faster than monthly and fortnightly are generated through nonlinear reactions, possibly through a Newtonian gravitational model. As R is the distance of the moon to the earth, the inverse cube law of tidal gravitational forcing will create cross-terms as r(t) is slightly changed due to the interactions of the tidal constituents.
 
 _1/(R+r(t))^3_
 
 ![f1](http://chart.apis.google.com/chart?cht=tx&chl=G\=\\frac{1}{(R-r(t))^3})
 
-![](https://imagizer.imageshack.com/img922/3247/UQMfpu.png)
+![](https://imagizer.imageshack.com/img924/9054/lLfVI4.png)
 
