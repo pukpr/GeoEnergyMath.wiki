@@ -75,3 +75,5 @@ The need for the extra harmonics is based on the best fit for the dLOD/dt model.
 
 ![](https://imagizer.imageshack.com/img924/7866/RYzAzn.png)
 
+[An introduction to tides - T. Gerkema
+](https://core.ac.uk/download/pdf/80950747.pdf)
