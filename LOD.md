@@ -71,3 +71,7 @@ _1/(R+r(t))^3_
 
 ![](https://imagizer.imageshack.com/img924/9054/lLfVI4.png)
 
+The need for the extra harmonics is based on the best fit for the dLOD/dt model. In the following chart, the delta difference between the data and model is seen in the expanded view of the lower panel, with the green difference curve showing periods on the order of 7 days and shorter. This is primarily due to the limited capability of keeping track of all the cross terms. A realistic gravitational forcing should create the nonlinear cross-terms via the inverse cube law above.
+
+![](https://imagizer.imageshack.com/img924/7866/RYzAzn.png)
+
