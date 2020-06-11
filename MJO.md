@@ -19,9 +19,17 @@ This uses the `enso_opt` driver but needs tuning for a daily data set.
 
 ![](https://imagizer.imageshack.com/img922/5086/7VUrwn.png)
 
+As the details are finely resolved, it may make sense to train on a subset of the data
+
+![](https://imagizer.imageshack.com/img923/8518/1nmmLL.png)
+
+![](https://imagizer.imageshack.com/img923/7449/JeZXG0.png)
+
+![](https://imagizer.imageshack.com/img923/1572/UsIlE1.png)
+
 ---
 
-Explore split training
+Explore split training, which is training on 1/2 the data and threads submitting metrics on the other 1/2. Thus, the training and validation are somewhat separated.
 
 `export SPLIT_TRAINING=1`
 `unset SPLIT_TRAINING`
