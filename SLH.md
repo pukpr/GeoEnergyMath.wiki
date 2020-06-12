@@ -4,8 +4,18 @@ Model fitting to the Sydney, Australia [Fort Denison monthly SLH data](https://w
 
 ![](https://imagizer.imageshack.com/img922/2696/Je4I5Y.png)
 
----
+This shows a clearer and better correlation, with an extra high-K factor included:
 
+![](https://imagizer.imageshack.com/img924/1201/0SHOTe.png)
+
+with 1/2 as a training interval
+![](https://imagizer.imageshack.com/img924/3913/7a92oV.png)
+
+Many more SLH data sets from around the world available here: https://www.psmsl.org/ so this is a treasure trove for experimenting
+
+---
+Parameter data saved here:
+<pre>
   -0.00277579118,
    0.01737522639,
   13.52215939742,
@@ -55,4 +65,4 @@ LT
   42.50412584675,   3.28314380083,  -6.02108500184,
   18.53048420252,   1.17852365824,  -5.12313694978,
 15917.42444057464,   5.37761728236,   0.00000000000,
-
+</pre>
