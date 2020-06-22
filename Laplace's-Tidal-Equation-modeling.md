@@ -4,7 +4,7 @@ The LTE project is derived from [Chapter 11](https://agupubs.onlinelibrary.wiley
 
 # Oceanic Indices
 
-* [ENSO-related](ENSO) -- NINO34, SOI, etc
+* [ENSO-related](ENSO) -- NINO34, SOI, UEP, etc
 * [AMO](ENSO) 
 * [PDO](ENSO) -- aka IPO
 * [IOD](ENSO) -- aka DMI
