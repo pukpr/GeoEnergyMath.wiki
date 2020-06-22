@@ -3,6 +3,7 @@
 * PDO - pdo.txt 
 * IOD - iod.txt
 * SOI - soi.txt
+* UEP - uep.txt
 
 These all use the `enso_opt` driver exec with the default settings, which are tuned for ENSO. 
 Thus, the no-ENSO datasets will take some time to find a solution.  
@@ -27,6 +28,12 @@ IOD training interval
 SOI training interval
 ---
 ![](https://imagizer.imageshack.com/img924/8756/beMTPh.png)
+
+UEP - Universal ENSO Proxy
+---
+![](https://imagizer.imageshack.com/img924/8014/mT3BKx.png)
+
+This extends back to 1650 and requires the impulse to be set to zero, since the sampling resolution is only once per year. Start with only a low modulation LTE parameter and then add the higher-K values. The tidal factors used for ENSO and UEP are nearly the same, suggesting that the model is stationary prior to 1880 for at least 200 years.
 
 ---
 # The use of `SPLIT_TRAINING` setting
