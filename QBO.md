@@ -68,3 +68,9 @@ Training and cross-validation outside the interval can help to identify potentia
 
 ![](https://imagizer.imageshack.com/v2/1045x597q90/r/922/4LKN42.png)
 
+Then cross-validating from fitting the daily records post-1979, and checking backwards to the start of QBO monthly records in 1953
+
+![](https://imagizer.imageshack.com/img924/5066/OyVJta.png)
+
+
+
