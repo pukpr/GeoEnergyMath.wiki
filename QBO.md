@@ -64,3 +64,7 @@ Use the **wgrib** utility to parse the grib file, and **grep** to filter out the
  ./wgrib.exe adaptor.mars.internal-1592948850.5726225-23213-1-97610098-d07a-439b-b63c-ab694c2bad0f.grib  -V -ieee -d all | grep max >qbo70.txt
 </pre>
 
+Training and cross-validation outside the interval can help to identify potentially anomalous states, such as the QBO anomaly of 2015-2016
+
+![](https://imagizer.imageshack.com/v2/1045x597q90/r/922/4LKN42.png)
+
