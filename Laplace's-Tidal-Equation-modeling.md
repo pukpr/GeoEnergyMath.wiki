@@ -17,7 +17,7 @@ The LTE project is derived from [Chapter 11](https://agupubs.onlinelibrary.wiley
 
 * [QBO](QBO)
 * [MJO](MJO)
-* [SAO](QBO)
+* [SAO](SAO)
 
 # Geophysical measures
 
