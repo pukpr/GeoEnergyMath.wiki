@@ -35,8 +35,8 @@ UEP - Universal ENSO Proxy
 
 This extends back to 1650 and requires the impulse to be set to zero, since the sampling resolution is only once per year. Start with only a low modulation LTE parameter and then add the higher-K values. The tidal factors used for ENSO and UEP are nearly the same, suggesting that the model is stationary prior to 1880 for at least 200 years.
 
-EMI -- El Nino Modoki Index
-
+EMI - El Nino Modoki Index
+---
 This is related to ENSO but concentrates on a higher-K standing wave mode. This blog post describes an experiment using this LTE software 👍  https://geoenergymath.com/2020/07/17/el-nino-modoki/
 
 ---
