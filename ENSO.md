@@ -25,6 +25,14 @@ IOD training interval
 ---
 ![](https://imagizer.imageshack.com/img922/4661/dmrf0h.png)
 
+That's with a poor initial LTE modulation. Instead, start with low modulations and gradually add higher wavenumber values
+
+![](https://imagizer.imageshack.com/img923/786/OxseXK.png)
+
+Then the cross-validation on a narrow training interval is stronger, i.e. need a reasonable fit before trying cross-val.
+
+![](https://imagizer.imageshack.com/img922/234/53v9FV.png)
+
 SOI training interval
 ---
 ![](https://imagizer.imageshack.com/img924/8756/beMTPh.png)
