@@ -39,12 +39,20 @@ The [art of cross-validation](https://www.semanticscholar.org/paper/The-Art-of-C
 
 ![](https://imagizer.imageshack.com/img922/8228/SiL6Du.png)
 
-The art of interpretation then boils down to evaluating -
-1. The model is good and the divergence is due to over-fitting on noise 
-2. The model is almost good and we are just missing some other factor(s) to account for an ideal correlation (this assumes no noise) 
-3. The model is a coincidental heuristic and just the right combination of factors was chosen to allow it to fit on all the intervals, while not degrading on the others.
+The art of interpretation then boils down to evaluating whether -
+*  The model is good and the divergence is due to over-fitting on noise 
+*  The model is almost good and we are just missing some other factor(s) to account for an ideal correlation (this assumes no noise) 
+*  The model is a coincidental heuristic and just the right combination of factors was chosen to allow it to fit on all the intervals, while not degrading on the others.
 
-There are so many aspects to cross-validation, see this presentation that we did.
+There are so many aspects to cross-validation, see this presentation (https://www.essoar.org/pdfjs/10.1002/essoar.10500568.1) that we did examining 6 different cross-validation approaches (including the temporal domain cross-validation described on this page).
 
+1.  Temporal-domain cross-validation (shown)
+2.  Frequency-domain cross-validation
+3.  Multiple-scale validation or mixed temporal/frequency cross-validation
+4.  Common-mode cross-validation of different measures, which could be at differing geospatial locations
+5.  Geophysics cross-validation, such as using length-of-day or NASA ephemeris data as calibration 
+6.  Out-of-band cross-validation, such as using proxy information not used for primary analysis
+
+The final stage for many geophysical measures may be a complete temporal AND spatial cross-validation, at the expense of larger memory and computational requirements.
 
 
