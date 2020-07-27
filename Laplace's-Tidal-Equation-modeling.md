@@ -35,5 +35,16 @@ This is essentially a time-series modeling and cross-validation tool. In time-do
 
 Poorly cross-validated models fits, such as the dotted green lines shown above indicate that the underlying model structure is either naively simple (such as the one shown) or not close to the real mechanism. The environment variables `TRAIN_START` and `TRAIN_END`are used to specify the training end-points.
 
+The [art of cross-validation](https://www.semanticscholar.org/paper/The-Art-of-Cross-Validation-in-Geostatistical-Clark/ab72b6037638c86ee726c89e9455d2f182820d1e) is that you need to be somewhat close in the initial model choice. If the wrong initial model is chosen and the validation regions clearly diverge, there is no reason to go on with that model. But if the model is close over all regions, then this is is a good starting point (cries of biased selection notwithstanding). Then if the selective interval training over-fits without huge degradation in the test/validation regions, then the model may have the right DOF. In the chart below, 3 orthogonal intervals have a severe case of over-fit training (set to only 40 years each) yet the surrounding validation intervals show only a modest diversion from the model.
+
+![](https://imagizer.imageshack.com/img922/8228/SiL6Du.png)
+
+The art of interpretation then boils down to evaluating -
+1. The model is good and the divergence is due to over-fitting on noise 
+2. The model is almost good and we are just missing some other factor(s) to account for an ideal correlation (this assumes no noise) 
+3. The model is a coincidental heuristic and just the right combination of factors was chosen to allow it to fit on all the intervals, while not degrading on the others.
+
+There are so many aspects to cross-validation, see this presentation that we did.
+
 
 
