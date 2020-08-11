@@ -33,3 +33,10 @@ Explore split training, which is training on 1/2 the data and threads submitting
 
 `export SPLIT_TRAINING=1`
 `unset SPLIT_TRAINING`
+
+---
+Very good correlation using expanded harmonics approach
+
+![](https://imagizer.imageshack.com/img923/4081/k746I0.png)
+
+
