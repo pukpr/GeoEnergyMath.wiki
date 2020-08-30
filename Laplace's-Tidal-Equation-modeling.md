@@ -28,6 +28,7 @@ The LTE project is derived from [Chapter 11](https://agupubs.onlinelibrary.wiley
 * [conventional tidal analysis](Tides)
 * [sea level height](SLH)
 
+An [interesting paper from 2020](https://www.onlinescientificresearch.com/articles/on-the-determinations-of-weather-seasonal-subseasonal-and-climate-scale-variability-and-overall-trends-in-the-atmosphere-and-ocean.pdf) that ties these cyclic indices to global climate variation. 
 
 # Cross-Validation
 
@@ -56,5 +57,6 @@ There are so many aspects to cross-validation, see this presentation (https://ww
 6.  Out-of-band cross-validation, such as using proxy information not used for primary analysis
 
 The final stage for many geophysical measures may be a complete temporal AND spatial cross-validation, at the expense of larger memory and computational requirements.
+
 
 
