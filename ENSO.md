@@ -16,6 +16,8 @@ All rely on an annual delta-like impulse `IMPULSE=DELTA`.
 > ![](https://imagizer.imageshack.com/img923/136/fXlVEc.png)
 > 1. [Characterization and implications of intradecadal variations in length of day (2013)](https://www.nature.com/articles/nature12282)
 > 2. [Semi‐decadal and decadal signals in atmospheric excitation of length‐of‐day (2020)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019EA000976)
+> 3. [Is there a quasi 60-year oscillation in global tides? (2021)](https://www.sciencedirect.com/science/article/abs/pii/S027843432100090X)
+
 
 
 
