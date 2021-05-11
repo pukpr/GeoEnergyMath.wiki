@@ -4,3 +4,7 @@
 ***
 
 _[Essay MATHEMATICS AND THE OCEAN](https://ww2.amstat.org/mam/01/essay.html)_
+
+
+[Ocean GCM including long-period tidal factors](https://github.com/mom-ocean/MOM5/pull/337)
+
