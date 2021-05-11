@@ -1,10 +1,14 @@
+Eplanation here =>
+
 * ### [Laplace's Tidal Equation modeling](Laplace's-Tidal-Equation-modeling)
 
 
 ***
 
-_[Essay MATHEMATICS AND THE OCEAN](https://ww2.amstat.org/mam/01/essay.html)_
+Extras
+
+> _[Essay MATHEMATICS AND THE OCEAN](https://ww2.amstat.org/mam/01/essay.html)_
 
 
-[Ocean GCM including long-period tidal factors](https://github.com/mom-ocean/MOM5/pull/337)
+> [Ocean GCM including long-period tidal factors](https://github.com/mom-ocean/MOM5/pull/337)
 
