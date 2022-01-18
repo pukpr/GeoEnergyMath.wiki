@@ -13,6 +13,8 @@ with 1/2 as a training interval
 
 Many more SLH data sets from around the world available here: https://www.psmsl.org/ so this is a treasure trove for experimenting
 
+check out: https://geoenergymath.com/2022/01/14/sea-level-height-as-a-proxy-for-enso/ for connection to ENSO
+
 ---
 Parameter data saved here:
 <pre>
@@ -59,9 +61,9 @@ LP
 3232.43118870000,   0.00000750592,  -0.12390642087,
 3396.79209660000,   0.00015041943,   1.19078311762,
 6793.58419320000,   0.00005277379,   0.68440015541,
-   8.88922533186,   0.77337290280,   0.24817121679,
 
 LT
+   8.88922533186,   0.77337290280,   0.24817121679,
   42.50412584675,   3.28314380083,  -6.02108500184,
   18.53048420252,   1.17852365824,  -5.12313694978,
 15917.42444057464,   5.37761728236,   0.00000000000,
