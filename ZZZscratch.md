@@ -1,3 +1,26 @@
+-- dumps a binary parameter file based on size of file / 8 bytes per long float
+with Text_IO;
+with Direct_IO;
+
+procedure Dump is
+   type LF is array(1..103) of Long_Float;  -- 824 bytes
+   package DIO is new Direct_IO(LF);
+   F : DIO.File_Type;
+   Data : LF;
+begin
+   DIO.Open(F, DIO.In_File, "enso_opt.exe.dert.parms");
+   DIO.Read(F, Data);
+   DIO.Close(F);
+   for I in Data'Range loop
+       Text_IO.Put_Line(Data(I)'Img);
+   end loop;
+end;
+
+
+
+
+----------------------------------------------
+
 procedure JULDAT(Y,M,D : in Integer;
                  H : in Long_Float;
                  TJD : out Long_Float) is
