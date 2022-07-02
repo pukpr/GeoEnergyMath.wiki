@@ -22,4 +22,10 @@ frequency. Then, fc − fm = 1/31.31 cpd and fc + fm = 1/23.59 cpd. Solving for 
 
 * https://www.frontiersin.org/articles/10.3389/fspas.2017.00004/full Deciphering Solar Magnetic Activity: Spotting Solar Cycle 25  Scott W. McIntosh1* and Robert J. Leamon2
 
+* https://iopscience.iop.org/article/10.3847/1538-4357/aaccf1/pdf "On the Variability of the Solar Mean Magnetic Field: Contributions from Various
+Magnetic Features on the Surface of the Sun" -- _The availability of SMMF measurements for more than two Hale cycles has been very helpful in studying its temporal behavior on various timescales, ranging from a few days to several years. The SMMF exhibits a dominant periodicity of_
+_≈27 days. The analysis by Haneychuk et al. (2003) reported that this rotation period does not vary with time, whereas a recent study by Xie et al. (2017) suggested that the rotation period of SMMF changes with the phase of the solar cycle._
+
+* https://academic.oup.com/mnras/article/502/4/5603/6133483 "Lifetimes and rotation within the solar mean magnetic field " -- _In recent literature, Bose & Nagaraju ([2018](javascript:;)) provided a novel approach to understanding the SMMF whereby they decomposed the SMMF through feature identification and pixel-by-pixel analysis of full-disc magnetograms. They concluded that: (i) the observed variability in the SMMF lies in the polarity imbalance of large-scale magnetic field structures on the visible surface of the Sun; (ii) the correlation between the flux from sunspots and the SMMF is statistically insignificant; and (iii) more critically that the background flux dominates the SMMF, accounting for around 89 per cent of the variation in the SMMF._
+
 
