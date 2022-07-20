@@ -1,6 +1,7 @@
-Eplanation here =>
+Explanation here =>
 
 * ### [Laplace's Tidal Equation modeling](Laplace's-Tidal-Equation-modeling)
+* ### [Read Me](https://github.com/pukpr/GeoEnergyMath#readme)
 
 
 ***
