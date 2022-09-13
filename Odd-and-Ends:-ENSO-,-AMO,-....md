@@ -26,5 +26,11 @@ try a later excluded region
 this is a CC=0.19 in the excluded region
 ![image](https://user-images.githubusercontent.com/2855758/189947169-851c7f49-4c74-4d32-a5a5-15fe747a606b.png)
 
+CC=0.268
+![image](https://user-images.githubusercontent.com/2855758/189947766-81a4864c-2a06-4669-b538-c16cf123c65e.png)
+
+this is a CC=0.34, note how all the El Nino peaks register
+![image](https://user-images.githubusercontent.com/2855758/189960633-feefe873-2897-462b-aa0c-9bb40e73d214.png)
+
 
 
