@@ -20,5 +20,11 @@ Now peek at what is before 1880
 
 ![image](https://user-images.githubusercontent.com/2855758/189902965-3c09cf82-de48-4f22-a040-4921cd2bcb07.png)
 
+try a later excluded region
+![image](https://user-images.githubusercontent.com/2855758/189939041-d3b739e7-6208-4853-a4c8-494c9b3b6582.png)
+
+this is a CC=0.19 in the excluded region
+![image](https://user-images.githubusercontent.com/2855758/189947169-851c7f49-4c74-4d32-a5a5-15fe747a606b.png)
+
 
 
