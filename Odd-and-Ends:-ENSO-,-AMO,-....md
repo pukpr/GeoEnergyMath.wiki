@@ -10,3 +10,15 @@ Series1 is AMO, Series2 is ENSO
 
 The relationship between the LTE modulation of AMO and ENSO is 13/9. In other words, the modulation ration of AMO to ENSO is 13/9, indicating approximately the main wavenumber ratio.
 
+***
+
+Cross-validation https://geoenergymath.com/2022/09/12/cross-validation/comment-page-1/#comment-3647
+
+![image](https://user-images.githubusercontent.com/2855758/189902305-929a9286-ed81-445b-86a6-6b6faeb424f9.png)
+
+Now peek at what is before 1880
+
+![image](https://user-images.githubusercontent.com/2855758/189902965-3c09cf82-de48-4f22-a040-4921cd2bcb07.png)
+
+
+
