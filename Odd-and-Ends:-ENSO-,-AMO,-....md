@@ -32,5 +32,13 @@ CC=0.268
 this is a CC=0.34, note how all the El Nino peaks register
 ![image](https://user-images.githubusercontent.com/2855758/189960633-feefe873-2897-462b-aa0c-9bb40e73d214.png)
 
+identifies the strong 1878 El Nino peak
+![image](https://user-images.githubusercontent.com/2855758/189961575-86401f10-e7d8-4d79-843c-e1e46fbc319e.png)
+
+from 1882 to 2005
+![image](https://user-images.githubusercontent.com/2855758/189998757-1a942760-add7-412f-811c-fc02c1d3e9fa.png)
+
+Taking the SOI CC=0.307
+![image](https://user-images.githubusercontent.com/2855758/190057700-6a6f55ba-979a-4d81-8c98-889d989a0138.png)
 
 
