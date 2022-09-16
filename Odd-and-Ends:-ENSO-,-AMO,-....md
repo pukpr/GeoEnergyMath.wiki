@@ -41,4 +41,14 @@ from 1882 to 2005
 Taking the SOI CC=0.307
 ![image](https://user-images.githubusercontent.com/2855758/190057700-6a6f55ba-979a-4d81-8c98-889d989a0138.png)
 
+This is amazing, at least for the 1850 to 1880 AMO cross-validation, which is truly out-of-band since I hadn't looked at it until this morning (9/15/2022)
+
+![image](https://user-images.githubusercontent.com/2855758/190467033-6bc19cfc-fd17-4f49-b72c-cf0db7320578.png)
+
+Not as good 
+![image](https://user-images.githubusercontent.com/2855758/190523462-532a6a45-ae3d-425b-aa40-346ad331370a.png)
+
+Peeking 👏
+![image](https://user-images.githubusercontent.com/2855758/190611562-167fc5a7-314b-4520-910f-4a0d94c30fb2.png)
+
 
