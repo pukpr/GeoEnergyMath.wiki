@@ -52,6 +52,8 @@ Peeking 👏
 ![image](https://user-images.githubusercontent.com/2855758/190611562-167fc5a7-314b-4520-910f-4a0d94c30fb2.png)
 
 ***
+AMO Resp file
+``
 REF_TIME                       0.000
 ALIAS                          FALSE
 CAL                            true
@@ -100,7 +102,9 @@ TREND                          FALSE
 -IMPAVALUE                      9.03
 -IMPBVALUE                      0.25
 -BG                             55.0
-
+``
+Par file
+``
 offs   -0.00001711551
 bg      0.00020030315
 impA   -0.00000102529
@@ -169,6 +173,15 @@ harm  21297
 harm  10025
 harm  4537
 harm  0
+``
+other training intervals (not from scratch but evolved)
+
+![image](https://user-images.githubusercontent.com/2855758/190839918-7bd5651d-594e-437b-93a0-aa3f50d54ad7.png)
+
+![image](https://user-images.githubusercontent.com/2855758/190870154-15a160d9-63a0-47f1-8d11-786d4473ac0e.png)
+
+![image](https://user-images.githubusercontent.com/2855758/190870363-83ebad3e-559c-405b-8d91-154721b356ea.png)
+
 
 
 
