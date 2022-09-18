@@ -183,6 +183,10 @@ other training intervals (not from scratch but evolved)
 ![image](https://user-images.githubusercontent.com/2855758/190870363-83ebad3e-559c-405b-8d91-154721b356ea.png)
 
 
+# IOD
+![image](https://user-images.githubusercontent.com/2855758/190921380-e7d48dea-81fd-4528-a50c-84d1da2f1bd1.png)
+![image](https://user-images.githubusercontent.com/2855758/190921748-e4cdc920-38f1-4144-8fc1-26a97571b0d1.png)
+
 
 
 
