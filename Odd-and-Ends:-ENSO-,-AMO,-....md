@@ -184,11 +184,25 @@ other training intervals (not from scratch but evolved)
 
 
 # IOD
-![image](https://user-images.githubusercontent.com/2855758/190921380-e7d48dea-81fd-4528-a50c-84d1da2f1bd1.png)
 ![image](https://user-images.githubusercontent.com/2855758/190921748-e4cdc920-38f1-4144-8fc1-26a97571b0d1.png)
 
+this is from scratch, the CC=0.999 contrasted to a .985 above.  Relaxing the CC may be the key
+![image](https://user-images.githubusercontent.com/2855758/190929439-4a5936ee-bc30-4b7e-a3c1-a313307d3939.png)
+
+this updated from an ENSO NINO34
+![image](https://user-images.githubusercontent.com/2855758/191093343-ea0f5ad7-0632-4b8a-9b10-d21543b29a28.png)
+
+alternate
+![image](https://user-images.githubusercontent.com/2855758/191342999-e282e290-95da-4467-a15f-fecd627dbcd5.png)
 
 
+
+# PDO
+![image](https://user-images.githubusercontent.com/2855758/191342869-5422eaf3-cd19-4d58-b910-a491d4558dd7.png)
+
+ enso_opt.exe.par.exclude1970-2005
+
+![image](https://user-images.githubusercontent.com/2855758/191352134-dae7f845-d145-4a71-8ecc-35c1709d73d7.png)
 
 
 
