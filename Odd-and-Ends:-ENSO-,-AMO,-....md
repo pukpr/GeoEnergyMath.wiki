@@ -1,3 +1,7 @@
+
+![image](https://user-images.githubusercontent.com/2855758/192016066-4d2af940-5987-407b-bc86-52d1bd55a753.png)
+
+
 ![image](https://user-images.githubusercontent.com/2855758/189455508-5a8e1db5-a068-4cc6-9275-a9d8929cda78.png)
 Series1 is AMO, Series2 is ENSO
 ![image](https://user-images.githubusercontent.com/2855758/189455682-49fec93c-6e91-4494-aeb7-4a99ff494e5c.png)
