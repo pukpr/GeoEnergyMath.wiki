@@ -208,6 +208,12 @@ alternate
 
 ![image](https://user-images.githubusercontent.com/2855758/191352134-dae7f845-d145-4a71-8ecc-35c1709d73d7.png)
 
+# SOI
+
+CC =0.845 on training
+
+![image](https://user-images.githubusercontent.com/2855758/192319172-65904d30-3f6a-4b6e-be76-7883b296337a.png)
+
 
 
 
