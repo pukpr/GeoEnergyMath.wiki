@@ -214,6 +214,29 @@ CC =0.845 on training
 
 ![image](https://user-images.githubusercontent.com/2855758/192319172-65904d30-3f6a-4b6e-be76-7883b296337a.png)
 
+This is interesting because I started with a fundamental LTE of 0.05 and allowed 8 harmonics to rearrange with a max of 500. CC = 0.75 after also providing a value of LTE=0.78 to the mix as that appeared in the spectrum
 
+![image](https://user-images.githubusercontent.com/2855758/192345546-51bf3298-8838-4e21-8c9c-5d6fa87f1e8c.png)
+
+`   0.00000000000 :trend:
+  -0.01244978615 :K0:
+  -0.07709815026 :level:
+  -0.75431809798,    0.15353400299,    0.14426134431-15
+   0.04997762100,    0.14549398125,   -0.89245693398 1
+   9.69565847418,    0.15543938462,   -3.02455667799 194
+  31.93569981960,    0.20227672416,    0.16227458048 639
+  24.18916856445,    0.37957225321,   -1.22043490703 484
+  15.79292823630,    0.18105129940,   -1.44287317147 316
+   4.84782923709,    0.15311203212,    1.33223493951 97
+  37.73310385571,    0.29352511731,   -2.14270299658 755
+   6.24720262512,    0.17230685511,    3.13197749730 125
+  47.87856091890,    0.66820841495,    2.60340581051 958
+EXITING
+CC   0.7493349261   0.0000000000   2 1
+   0.99990136692:dLOD:`
+
+# AMO
+
+![image](https://user-images.githubusercontent.com/2855758/193040101-d14b16fc-1f91-412d-a9f3-8b00202e57e5.png)
 
 
