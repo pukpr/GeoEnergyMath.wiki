@@ -242,6 +242,7 @@ CC   0.7493349261   0.0000000000   2 1
 # SOI DARWIN
 
 ![image](https://user-images.githubusercontent.com/2855758/193474922-202823b8-e57f-49ce-8be3-428c44aea81c.png)
+(wrong excluded training)
 
 `offs   -0.00001022478
 bg      0.00000208019
@@ -313,5 +314,6 @@ harm  18621
 harm  10
 harm  0
 `
+![image](https://user-images.githubusercontent.com/2855758/193475135-8e2ac30a-8ce4-4b69-8b0a-a24561f447bb.png)
 
 
