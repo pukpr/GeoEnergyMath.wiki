@@ -314,6 +314,50 @@ harm  18621
 harm  10
 harm  0
 `
+cc=0.84
 ![image](https://user-images.githubusercontent.com/2855758/193475135-8e2ac30a-8ce4-4b69-8b0a-a24561f447bb.png)
 
+# Tahiti
+
+cc=0.736 (reverse)
+![image](https://user-images.githubusercontent.com/2855758/193574272-176487a9-d7ac-4f11-ad5a-36429e5b0a23.png)
+
+cc=0.8 (not-reversed)
+![image](https://user-images.githubusercontent.com/2855758/193580559-837ca3aa-0fa3-4d29-bba5-bb19cc27e911.png)
+
+cross-validation
+![image](https://user-images.githubusercontent.com/2855758/193658222-3c61c69a-f03f-4603-a71f-8273656778e3.png)
+
+Back to DARWIN
+![image](https://user-images.githubusercontent.com/2855758/193658616-debbc25e-5b91-4045-8a96-09f15ed2d405.png)
+
+# SOI check
+![image](https://user-images.githubusercontent.com/2855758/193728965-83168550-377c-4f29-8aac-46626de50460.png)
+
+# Darwin 
+`   0.00000000000 :trend:
+
+  -0.01963754576 :K0:
+
+   0.36583450104 :level:
+
+  -2.24659293816,    0.19625410385,    1.01355077095 10
+
+  -0.59679399143,    0.16664773771,    1.93053180169 3
+
+  23.81338660204,    0.83159038559,   -2.18850922556-101
+
+  -0.23642121209,    0.19255849647,   -0.52880629447 1`
+
+![image](https://user-images.githubusercontent.com/2855758/193857165-11564827-69c8-410f-8079-5c8b8ec6e568.png)
+
+12 high harmonics
+![image](https://user-images.githubusercontent.com/2855758/193972315-b971f1a1-5725-4abf-a1dc-5933e48d9df1.png)
+
+![image](https://user-images.githubusercontent.com/2855758/194061758-fa3eff0d-3c7d-4a4f-88a2-09a069da9332.png)
+
+![image](https://user-images.githubusercontent.com/2855758/194085422-78e562ac-7547-4942-a971-0763a7daa6a0.png)
+
+Tahiti
+![image](https://user-images.githubusercontent.com/2855758/194213303-e12a0fe5-ee19-4974-a440-e7a4a379dbdd.png)
 
