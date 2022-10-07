@@ -385,5 +385,9 @@ Only 4 LTE 0.24, 23.8, 0.6, 2.2
 Tahiti (from Darwin)
 ![image](https://user-images.githubusercontent.com/2855758/194402357-b2ecda0d-9d6c-4df2-b2a9-c899bff43ed0.png)
 
+Darwin (12 harmonics) stiff solution
+![image](https://user-images.githubusercontent.com/2855758/194548221-5af3f1a7-16d0-4a3d-8ddd-f512e023e61e.png)
+
+![image](https://user-images.githubusercontent.com/2855758/194567423-0fd2cd82-589d-4903-8ae1-b43e9e71faf9.png)
 
 
