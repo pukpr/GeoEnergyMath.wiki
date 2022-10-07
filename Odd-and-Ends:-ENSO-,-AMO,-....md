@@ -375,3 +375,15 @@ Tahiti
 
 Darwin
 ![image](https://user-images.githubusercontent.com/2855758/194359216-1bb25483-c775-4b74-8c87-e1bab364c78f.png)
+
+Only 4 LTE 0.24, 23.8, 0.6, 2.2
+![image](https://user-images.githubusercontent.com/2855758/194360365-cb4066f8-5688-4c4d-8e73-523150686125.png)
+
+3 extra harmonics
+![image](https://user-images.githubusercontent.com/2855758/194371796-21c09824-a4eb-4e22-a550-398af5dd2b25.png)
+
+Tahiti (from Darwin)
+![image](https://user-images.githubusercontent.com/2855758/194402357-b2ecda0d-9d6c-4df2-b2a9-c899bff43ed0.png)
+
+
+
