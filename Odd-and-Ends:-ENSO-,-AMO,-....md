@@ -397,3 +397,21 @@ middle
 ![image](https://user-images.githubusercontent.com/2855758/194638747-90a6ced5-db90-44b4-9000-831d9c1af95c.png)
 
 ![image](https://user-images.githubusercontent.com/2855758/194679417-e15b3b46-3c53-468b-9a48-4c1bf4e75223.png)
+
+Darwin tweet?
+![image](https://user-images.githubusercontent.com/2855758/194783176-d60e4ba1-9b8b-4387-b867-c64be7bbd839.png)
+
+
+Tahiti exclude w/trend  lower fit
+![image](https://user-images.githubusercontent.com/2855758/194783230-b79064ec-2f63-4b9a-a396-dec0a91f48ec.png)
+
+upper fit overcompensates the trend
+![image](https://user-images.githubusercontent.com/2855758/194783341-55f91648-7b09-404e-bf4c-0be54e269ad2.png)
+
+
+![image](https://user-images.githubusercontent.com/2855758/194791162-bdc815c4-3fd8-44a5-9b92-a1ac444de55b.png)
+
+# Darwin
+
+![image](https://user-images.githubusercontent.com/2855758/195609092-16189d6d-b38d-4a48-932c-6daad0b0d887.png)
+
